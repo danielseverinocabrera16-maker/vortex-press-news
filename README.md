@@ -65,3 +65,6 @@ vortex-press-news/
 ├── package.json             # Dependencias y scripts de ejecución
 ├── server.js                # Servidor Express local
 └── vercel.json              # Configuración de rutas para despliegue en Vercel
+- **Vista principal en producción (`vortex-press-news.vercel.app`):**  
+  ![VORTEX PRESS en producción](<img width="1905" height="917" alt="Captura de pantalla 2026-11-27 220010" src="https://github.com/user-attachments/assets/f07713eb-9e6b-4a24-8574-dde348250393" />
+)
