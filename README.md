@@ -65,6 +65,3 @@ vortex-press-news/
 ├── package.json             # Dependencias y scripts de ejecución
 ├── server.js                # Servidor Express local
 └── vercel.json              # Configuración de rutas para despliegue en Vercel
-
-- **Vista principal (Modo Oscuro — Feed de 16 tarjetas con caché TTL):**
-<img width="1905" height="917" alt="image" src="https://github.com/user-attachments/assets/22321080-e66d-42a6-ac11-7a12d575f3db" />
