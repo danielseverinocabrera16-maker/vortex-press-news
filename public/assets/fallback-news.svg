@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="vxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F14" />
+      <stop offset="60%" stop-color="#111820" />
+      <stop offset="100%" stop-color="#16221B" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#vxBg)" />
+  <rect x="24" y="24" width="752" height="452" rx="12" fill="none" stroke="#107C10" stroke-width="2" opacity="0.7" />
+  <circle cx="400" cy="195" r="52" fill="#111820" stroke="#22C55E" stroke-width="2.5" />
+  <text x="400" y="211" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="42" font-weight="700" fill="#22C55E">V</text>
+  <text x="400" y="290" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700" letter-spacing="3" fill="#F3F6F9">VORTEX PRESS</text>
+  <text x="400" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" letter-spacing="1.6" fill="#22C55E">REAL-TIME INTELLIGENCE &amp; JOURNALISM</text>
+</svg>
